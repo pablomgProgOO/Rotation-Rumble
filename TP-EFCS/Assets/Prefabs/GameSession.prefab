@@ -1,0 +1,196 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7620598551348120535
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8157292045270209905}
+  - component: {fileID: 4045685301224482104}
+  - component: {fileID: 7011970344715193445}
+  m_Layer: 0
+  m_Name: GameSession
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8157292045270209905
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7620598551348120535}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 7.70933, y: -0, z: -0.92545}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4045685301224482104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7620598551348120535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d398a1e3e2f458c45b4a817d2a750ab1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameSession
+  database: {fileID: 7011970344715193445}
+--- !u!114 &7011970344715193445
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7620598551348120535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c58f5718e234d6c44a5b6669804eebe3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameDatabase
+  defaultTops:
+  - displayName: Brass Blaze
+    modelPrefab: {fileID: 919132149155446097, guid: a9cabb18735f9754faaf0de8e7e6b88d, type: 3}
+    powerPrefab: {fileID: 2425704465073987692, guid: a2d77a6e54d14bf479851f654d582653, type: 3}
+    stats:
+      stamina: 6
+      speed: 9
+      weight: 5
+  - displayName: Volcan Titan
+    modelPrefab: {fileID: 919132149155446097, guid: 75bd38ce1e288cc4a878dd5e4e723607, type: 3}
+    powerPrefab: {fileID: 1059698260447240877, guid: 997528bf6d962e04ebc138402cb817df, type: 3}
+    stats:
+      stamina: 5
+      speed: 6
+      weight: 9
+  - displayName: Golden Warrior
+    modelPrefab: {fileID: 919132149155446097, guid: bdce3d43876780a4d85a00d0b9c4f4e3, type: 3}
+    powerPrefab: {fileID: -7419971687534443784, guid: ac2359f8c7b669146956d3d7c56063ab, type: 3}
+    stats:
+      stamina: 7
+      speed: 6
+      weight: 7
+  - displayName: Rock Boulder
+    modelPrefab: {fileID: 919132149155446097, guid: 5900c90c7f00b3e40a391330e970f03f, type: 3}
+    powerPrefab: {fileID: 5127607123010508658, guid: 1acd4d6bb66b9fa48ab84f14722b2a11, type: 3}
+    stats:
+      stamina: 7
+      speed: 3
+      weight: 10
+  - displayName: Venom Serpent
+    modelPrefab: {fileID: 919132149155446097, guid: 934e0e61beeeb7a469c5863d83093104, type: 3}
+    powerPrefab: {fileID: 539146220877693574, guid: 0b7b45194c38893429f1c5da72a1acd5, type: 3}
+    stats:
+      stamina: 6
+      speed: 8
+      weight: 6
+  - displayName: Air Avatar
+    modelPrefab: {fileID: 919132149155446097, guid: e63f7817d87c4d147adf3123585782de, type: 3}
+    powerPrefab: {fileID: 2156065370686595138, guid: 71da216525ab6ad48b5fd6548028602f, type: 3}
+    stats:
+      stamina: 6
+      speed: 10
+      weight: 4
+  - displayName: Ocean Siren
+    modelPrefab: {fileID: 919132149155446097, guid: 549f3da5404251b498a11cc58995acc6, type: 3}
+    powerPrefab: {fileID: -6097224394116579202, guid: 15eab114c2060f549aa4c0feadafc3a6, type: 3}
+    stats:
+      stamina: 10
+      speed: 5
+      weight: 5
+  - displayName: Storm Guardian
+    modelPrefab: {fileID: 919132149155446097, guid: 6b9a4e0df54ec1a4fa30979fc68ecd44, type: 3}
+    powerPrefab: {fileID: -1838206197622521028, guid: 15c5b5aeea7a6c34796f9fa50afc17ee, type: 3}
+    stats:
+      stamina: 9
+      speed: 4
+      weight: 7
+  - displayName: Steam Shadow
+    modelPrefab: {fileID: 919132149155446097, guid: b7c38d100c6ca9d45bb55e1981e6f36d, type: 3}
+    powerPrefab: {fileID: 531092674975867206, guid: 51b95c9e43feafc44b8f6fcc9de9089a, type: 3}
+    stats:
+      stamina: 5
+      speed: 9
+      weight: 6
+  - displayName: Wind Blade
+    modelPrefab: {fileID: 919132149155446097, guid: bd721f694a745f14980167dfd41403da, type: 3}
+    powerPrefab: {fileID: -4608846776058293985, guid: 56de19a1240c679448ccae4c853c59ba, type: 3}
+    stats:
+      stamina: 4
+      speed: 9
+      weight: 7
+  - displayName: Gamma Ray
+    modelPrefab: {fileID: 919132149155446097, guid: 09d21cfa343d88b4fa4352019aa95901, type: 3}
+    powerPrefab: {fileID: 1737592936369546067, guid: e12484dfb8f968f4d923ea5dfb329489, type: 3}
+    stats:
+      stamina: 7
+      speed: 4
+      weight: 9
+  - displayName: Wave Ship
+    modelPrefab: {fileID: 919132149155446097, guid: 894039994f0e7b5429255ee4918b1c14, type: 3}
+    powerPrefab: {fileID: 4995005571772824071, guid: 9485c511252ebe547a4a206ef595b732, type: 3}
+    stats:
+      stamina: 8
+      speed: 5
+      weight: 7
+  - displayName: Justice Mist
+    modelPrefab: {fileID: 919132149155446097, guid: 6086fd8a5672ad44e8f78306cc897060, type: 3}
+    powerPrefab: {fileID: -2848986859290492623, guid: 40efc73436d0db04d86b248a6b2aa967, type: 3}
+    stats:
+      stamina: 8
+      speed: 6
+      weight: 6
+  - displayName: Ignition Architect
+    modelPrefab: {fileID: 919132149155446097, guid: 66a59e10946a51b4e81782401985b99b, type: 3}
+    powerPrefab: {fileID: 1363486254128871375, guid: 52c0407a957ff504a8340ce615b06c95, type: 3}
+    stats:
+      stamina: 7
+      speed: 7
+      weight: 6
+  arenas:
+  - displayName: Arena Hell
+    boostDescription: Augmentation Vitesse et Poids
+    preview: {fileID: 21300000, guid: 04d56cd0540d9a14fbf1edf7f8a6e02d, type: 3}
+    skybox: {fileID: 2100000, guid: 01a65cffd361a9842b13d14348c7f924, type: 2}
+    music: {fileID: 8300000, guid: 24ebf9fa911a87347a103a2509d2908b, type: 3}
+    staminaBonus: 0
+    speedBonus: 3
+    weightBonus: 2
+    staminaDrainMultiplier: 2
+  - displayName: Arena Heaven
+    boostDescription: Augmentation Stamina et Vitesse
+    preview: {fileID: 21300000, guid: 623525242ea73b64aabadb3675628904, type: 3}
+    skybox: {fileID: 2100000, guid: a6c8bcc045582be47b06f708578d8c90, type: 2}
+    music: {fileID: 8300000, guid: 457771d0864a67842a71c2fb0a3fdc1a, type: 3}
+    staminaBonus: 2
+    speedBonus: 2
+    weightBonus: 0
+    staminaDrainMultiplier: 1
+  - displayName: Arena Cosmos
+    boostDescription: Augmentation Vitesse et Poids
+    preview: {fileID: 21300000, guid: 28297ae7fa83ea04da1ba6725a12eefe, type: 3}
+    skybox: {fileID: 2100000, guid: 474ef41583c324545b8600d22a27c923, type: 2}
+    music: {fileID: 8300000, guid: a4e3acaf09110704d9ec20041b5a949f, type: 3}
+    staminaBonus: 1
+    speedBonus: 2
+    weightBonus: 2
+    staminaDrainMultiplier: 2
+  - displayName: 'Arena Nuclear '
+    boostDescription: Augmentation Poids
+    preview: {fileID: 21300000, guid: fa8d4397799332d42954efbdc14dd913, type: 3}
+    skybox: {fileID: 2100000, guid: 2709a5b81a741724fb62baaa1f8115eb, type: 2}
+    music: {fileID: 8300000, guid: 4cd7c6b391f7ea444903e72b3bf64a6b, type: 3}
+    staminaBonus: 0
+    speedBonus: 1
+    weightBonus: 3
+    staminaDrainMultiplier: 2

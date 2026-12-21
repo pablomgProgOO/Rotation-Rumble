@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c6bce8585407b6f43bcf53786101020f
+timeCreated: 1491826609
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 51233
+  packageName: Character Select Carousel (uGUI)
+  packageVersion: 2.2
+  assetPath: Assets/Laireon Games/Character Carousel/Prefabs/Sci Fi Element.prefab
+  uploadId: 484125

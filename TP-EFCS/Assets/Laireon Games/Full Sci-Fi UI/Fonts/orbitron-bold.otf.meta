@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: c94f569476ef8234facbca780201a988
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -1
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Orbitron
+  fontNames:
+  - Orbitron
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 08d9768e73bc7c24795033a8c79db92e, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 51233
+  packageName: Character Select Carousel (uGUI)
+  packageVersion: 2.2
+  assetPath: Assets/Laireon Games/Full Sci-Fi UI/Fonts/orbitron-bold.otf
+  uploadId: 484125

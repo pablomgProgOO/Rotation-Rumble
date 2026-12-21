@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 31d23efb1d5bf134a82433cf57452241
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 51233
+  packageName: Character Select Carousel (uGUI)
+  packageVersion: 2.2
+  assetPath: Assets/Laireon Games/Character Carousel/Prefabs/Dynamic Carousel.prefab
+  uploadId: 484125

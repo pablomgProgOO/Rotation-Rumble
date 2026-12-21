@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 56658d489c8bec4419305af903a6d179
+timeCreated: 1491826609
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 51233
+  packageName: Character Select Carousel (uGUI)
+  packageVersion: 2.2
+  assetPath: Assets/Laireon Games/Character Carousel/Prefabs/Dynamic Element.prefab
+  uploadId: 484125

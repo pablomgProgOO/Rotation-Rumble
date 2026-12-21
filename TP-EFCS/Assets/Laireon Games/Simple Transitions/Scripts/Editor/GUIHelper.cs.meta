@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 38e02e1a43cecaf488e780e692ce478a
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 51233
+  packageName: Character Select Carousel (uGUI)
+  packageVersion: 2.2
+  assetPath: Assets/Laireon Games/Simple Transitions/Scripts/Editor/GUIHelper.cs
+  uploadId: 484125

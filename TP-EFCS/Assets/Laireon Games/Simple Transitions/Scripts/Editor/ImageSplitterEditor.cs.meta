@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e8217ba97c22b44408f9e281b2d937a2
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 51233
+  packageName: Character Select Carousel (uGUI)
+  packageVersion: 2.2
+  assetPath: Assets/Laireon Games/Simple Transitions/Scripts/Editor/ImageSplitterEditor.cs
+  uploadId: 484125

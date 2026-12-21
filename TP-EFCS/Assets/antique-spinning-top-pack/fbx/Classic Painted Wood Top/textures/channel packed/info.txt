@@ -1,0 +1,13 @@
+Channel packed texture maps for efficient game engine use.
+
+Painted_Wood_Top_unreal_map texture channels:
+Red = Ambient Occlusion
+Green = Roughness
+Blue = Metallic
+Alpha = None
+
+Painted_Wood_Top_unity_map texture channels:
+Red = Metallic
+Green = Ambient Occlusion
+Blue = None
+Alpha = Smoothness (inverted Roughness)

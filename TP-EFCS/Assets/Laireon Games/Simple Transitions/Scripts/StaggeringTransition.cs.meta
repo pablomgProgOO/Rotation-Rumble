@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 0ca80af3bc20fd8428665e70fda20ca9
+timeCreated: 1424456726
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 51233
+  packageName: Character Select Carousel (uGUI)
+  packageVersion: 2.2
+  assetPath: Assets/Laireon Games/Simple Transitions/Scripts/StaggeringTransition.cs
+  uploadId: 484125
